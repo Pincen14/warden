@@ -1,0 +1,8 @@
+{
+  "name": "warden",
+  "owner": { "name": "Pincen14", "url": "https://github.com/Pincen14" },
+  "metadata": { "description": "Warden: scan agent skills, plugins and repos before you install them." },
+  "plugins": [
+    { "name": "warden", "source": "./", "description": "Scan skills/plugins/repos before installing them." }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "warden",
+  "displayName": "Warden",
+  "version": "0.5.0",
+  "description": "Security gate for third-party agent skills, plugins, MCP servers and repos: static scanner + isolated LLM judge, before anything is installed.",
+  "author": { "name": "Pincen14", "url": "https://github.com/Pincen14" },
+  "homepage": "https://github.com/Pincen14/warden",
+  "repository": "https://github.com/Pincen14/warden",
+  "license": "MIT",
+  "keywords": ["security", "supply-chain", "prompt-injection", "agent-skills", "mcp", "scanner"]
+}
